@@ -1,3 +1,12 @@
+ev3dev-base-files (4.0.0) trixie; urgency=medium
+
+  * Update for ev3dev-trixie
+  * Add the version fields to os-release and remove the version from the name
+  * Fix the dpkg vendor information, so that building packages works like on
+    Debian
+
+ -- David Lechner <david@lechnology.com>  Sun, 27 Dec 2026 11:10:47 -0600
+
 ev3dev-base-files (3.0.0) bullseye; urgency=medium
 
   * Update for ev3dev-bullseye
