@@ -2,15 +2,16 @@ Source: ev3dev-base-files
 Section: admin
 Priority: required
 Maintainer: David Lechner <david@lechnology.com>
-Standards-Version: 4.3.0
-Build-Depends: debhelper (>= 10), config-package-dev,
-    base-files (>= 11), base-files (<< 12)
+Standards-Version: 4.7.2
+Rules-Requires-Root: no
+Build-Depends: debhelper-compat (= 13), config-package-dev,
+    base-files (>= 13), base-files (<< 14)
 Vcs-Browser: https://github.com/ev3dev/ev3dev-base-files
 Vcs-Git: https://github.com/ev3dev/ev3dev-base-files.git
 
 Package: ev3dev-base-files
 Architecture: all
-Depends: base-files (>= 11), base-files (<< 12), ${misc:Depends}
+Depends: base-files (>= 13), base-files (<< 14), ${misc:Depends}
 Provides: ${diverted-files}
 Conflicts: ${diverted-files}
 Description: ev3dev branding of Debian base-files
