@@ -15,4 +15,5 @@ Depends: base-files (>= 13), base-files (<< 14), ${misc:Depends}
 Provides: ${diverted-files}
 Conflicts: ${diverted-files}
 Description: ev3dev branding of Debian base-files
- This package contains the ev3dev branding to apply on top of Debian.
+ This package contains the ev3dev branding to apply on top of Debian. It also
+ makes apt prefer packages from the ev3dev archive.
