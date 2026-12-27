@@ -1,7 +1,10 @@
-PRETTY_NAME="ev3dev-bullseye"
-NAME="ev3dev-bullseye"
+PRETTY_NAME="ev3dev-trixie"
+NAME="ev3dev"
+VERSION_ID="13"
+VERSION="13 (trixie)"
+VERSION_CODENAME=trixie
 ID=ev3dev
 ID_LIKE=debian
-HOME_URL="http://www.ev3dev.org"
-SUPPORT_URL="http://www.ev3dev.org/support"
+HOME_URL="https://www.ev3dev.org"
+SUPPORT_URL="https://www.ev3dev.org/support"
 BUG_REPORT_URL="https://github.com/ev3dev/ev3dev/issues"
