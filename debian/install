@@ -1,4 +1,3 @@
-src/apt.conf.d/* /etc/apt/apt.conf.d/
 src/ev3dev /etc/dpkg/origins/
 src/issue.ev3dev /etc/
 src/issue.net.ev3dev /etc/
